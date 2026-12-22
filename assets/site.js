@@ -2,7 +2,7 @@
 
 /* BOOKING LINK. Change this one line to switch every "Book a call" button on the site
    (all of them are <a data-book>). Example: 'https://keys-media-consulting.com/optin' */
-var KMC_BOOKING_URL = 'mailto:josh@keysmediaconsulting.com?subject=Keys%20Media%20Consulting%20Call';
+var KMC_BOOKING_URL = 'https://keys-media-consulting.com/optin';
 
 (function () {
   function applyBooking() {
