@@ -1,8 +1,8 @@
 /* Keys Media Consulting: shared behaviour for every page. */
 
 /* BOOKING LINK. Change this one line to switch every "Book a call" button on the site
-   (all of them are <a data-book>). Example: 'https://keys-media-consulting.com/optin' */
-var KMC_BOOKING_URL = 'https://keys-media-consulting.com/optin';
+   (all of them are <a data-book>). Example: '/book/' */
+var KMC_BOOKING_URL = '/book/';
 
 (function () {
   function applyBooking() {
