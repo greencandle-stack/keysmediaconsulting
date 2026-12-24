@@ -4,7 +4,7 @@
 
 Canonical site: https://keysmediaconsulting.com
 Contact: josh@keysmediaconsulting.com
-Booking: https://keysmediaconsulting.com/#book
+Booking: https://keysmediaconsulting.com/book/
 
 ### Key facts
 
@@ -34,6 +34,8 @@ Booking: https://keysmediaconsulting.com/#book
 - [About Keys Media and Brandon Keys](https://keysmediaconsulting.com/about/): company key facts, founder bio, talks and appearances, team
 - [Done-for-you YouTube management for founders and executives](https://keysmediaconsulting.com/youtube-management/): the service, step by step
 - [YouTube for Bitcoin and finance](https://keysmediaconsulting.com/bitcoin-finance-youtube/): how the work applies to Bitcoin and finance, including compliance review
+- [YouTube for financial advisors](https://keysmediaconsulting.com/youtube-for-financial-advisors/): SEC and FINRA basics, compliance review and topics
+- [YouTube for conferences and events](https://keysmediaconsulting.com/conference-youtube/): packaging talks for YouTube, with BTC Prague figures
 
 ## Client stories
 
@@ -59,6 +61,7 @@ Booking: https://keysmediaconsulting.com/#book
 ## Guides
 
 - [How to hire a YouTube strategist](https://keysmediaconsulting.com/how-to-hire-a-youtube-strategist/): the kinds of help available, what each asks of your time, and who to consider besides us
+- [What YouTube management costs](https://keysmediaconsulting.com/youtube-management-cost/): published prices from other firms, with sources
 
 ## Optional
 

@@ -128,3 +128,14 @@
   .kmc-nav{margin-left:0;width:100%;order:3;gap:12px}
   .kmc-header{position:static}
 }
+
+/* kmc-table stack: rows become blocks on phones so no column is cut off */
+@media (max-width: 640px) {
+  .kmc-table-stack .kmc-table { min-width: 0; display: block; }
+  .kmc-table-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .kmc-table-stack tbody, .kmc-table-stack tr, .kmc-table-stack tbody th, .kmc-table-stack td { display: block; width: auto; }
+  .kmc-table-stack tr { padding: 12px 0; }
+  .kmc-table-stack tbody th, .kmc-table-stack td { border: 0; padding: 4px 14px; }
+  .kmc-table-stack td::before { content: attr(data-label) ": "; opacity: .7; }
+  .kmc-table-stack td:empty { display: none; }
+}

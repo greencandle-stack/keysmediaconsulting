@@ -28,3 +28,30 @@ var KMC_BOOKING_URL = '/book/';
     frame.focus();
   });
 })();
+
+/* GOOGLE ANALYTICS. Paste the Measurement ID (G-XXXXXXXXXX) to switch it on; empty = nothing loads.
+   Update /privacy/ in the same push. Cookies stay off for visitors in the EEA, UK and Switzerland. */
+var KMC_GA_ID = '';
+
+(function () {
+  if (!KMC_GA_ID || location.hostname !== 'keysmediaconsulting.com') return;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+  gtag('js', new Date());
+  gtag('config', KMC_GA_ID);
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + KMC_GA_ID;
+  document.head.appendChild(s);
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target : null;
+    if (!t) return;
+    var v = t.closest('.kmc-video__btn, lite-youtube');
+    if (t.closest('a[data-book]')) gtag('event', 'book_call_click', { page_path: location.pathname });
+    else if (t.closest('a[href^="mailto:"]')) gtag('event', 'email_click', { page_path: location.pathname });
+    else if (v) gtag('event', 'site_video_play', { page_path: location.pathname });
+  }, true);
+})();
