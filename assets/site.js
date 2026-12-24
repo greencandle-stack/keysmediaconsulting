@@ -31,7 +31,7 @@ var KMC_BOOKING_URL = '/book/';
 
 /* GOOGLE ANALYTICS. Paste the Measurement ID (G-XXXXXXXXXX) to switch it on; empty = nothing loads.
    Update /privacy/ in the same push. Cookies stay off for visitors in the EEA, UK and Switzerland. */
-var KMC_GA_ID = '';
+var KMC_GA_ID = 'G-HRZXY0M0CD';
 
 (function () {
   if (!KMC_GA_ID || location.hostname !== 'keysmediaconsulting.com') return;
