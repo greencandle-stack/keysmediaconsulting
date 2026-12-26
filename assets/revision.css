@@ -351,3 +351,21 @@ main>section#creative-systems{padding:0}
  #proof .film details{padding-top:10px}
 }
 @media(prefers-reduced-motion:reduce){#proof .ready .film,#proof .filmline,#proof .playfilm img,.social-card{transition:none}}
+
+/* Viral ad feature */
+.viral-ad{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;background:#101828;color:#fff;padding:clamp(20px,4vw,60px);margin-bottom:clamp(16px,2vw,28px);text-align:left}
+.viral-ad__media video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:8px}
+.viral-ad .platform{color:#4be39a;font-size:.72rem;letter-spacing:.14em}
+.viral-ad h3{font-size:clamp(1.5rem,2.4vw,2.5rem);line-height:1.12;letter-spacing:-.03em;color:#fff;margin:0 0 20px;text-wrap:balance}
+.viral-ad__stat{display:block;font-size:clamp(4.6rem,10vw,10rem);line-height:.9;letter-spacing:-.07em;font-weight:900;margin-bottom:14px}
+#social-proof .viral-ad p{color:#d0d5dd;font-size:1.06rem;line-height:1.55;max-width:58ch;margin:0}
+.viral-ad__steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0 22px;padding:0}
+.viral-ad__steps a{display:block;color:#fff;text-decoration:none;border-top:2px solid #4be39a;padding-top:14px}
+.viral-ad__steps :is(small,b,span){display:block}
+.viral-ad__steps small{color:#98a2b3;font-size:.8rem}
+.viral-ad__steps b{font-size:clamp(1.6rem,2.4vw,2.4rem);letter-spacing:-.05em;line-height:1.25}
+.viral-ad__steps span{color:#d0d5dd;font-size:.92rem;line-height:1.35}
+.viral-ad__steps a:is(:hover,:focus-visible) span{color:#fff;text-decoration:underline}
+#social-proof .viral-ad .viral-ad__note{color:#98a2b3;font-size:.8rem}
+@media(min-width:901px){.social-grid--five{grid-template-columns:repeat(6,1fr)}.social-grid--five .social-card{grid-column:span 2}.social-grid--five .social-card:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:740px){.viral-ad{grid-template-columns:minmax(0,1fr)}.viral-ad__media{max-width:300px;width:100%;margin-inline:auto}.viral-ad__steps{gap:10px}}

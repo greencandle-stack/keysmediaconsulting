@@ -54,4 +54,12 @@ var KMC_GA_ID = 'G-HRZXY0M0CD';
     else if (t.closest('a[href^="mailto:"]')) gtag('event', 'email_click', { page_path: location.pathname });
     else if (v) gtag('event', 'site_video_play', { page_path: location.pathname });
   }, true);
+  // The ad is a native video: count its first play (media events do not bubble, so capture)
+  document.addEventListener('play', function (e) {
+    var m = e.target;
+    if (m.closest && m.closest('.viral-ad') && !m.dataset.kmcPlayed) {
+      m.dataset.kmcPlayed = '1';
+      gtag('event', 'site_video_play', { page_path: location.pathname });
+    }
+  }, true);
 })();
