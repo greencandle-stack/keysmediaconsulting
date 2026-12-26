@@ -49,7 +49,7 @@ var KMC_GA_ID = 'G-HRZXY0M0CD';
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null;
     if (!t) return;
-    var v = t.closest('.kmc-video__btn, lite-youtube');
+    var v = t.closest('.kmc-video__btn, .playfilm, lite-youtube');
     if (t.closest('a[data-book]')) gtag('event', 'book_call_click', { page_path: location.pathname });
     else if (t.closest('a[href^="mailto:"]')) gtag('event', 'email_click', { page_path: location.pathname });
     else if (v) gtag('event', 'site_video_play', { page_path: location.pathname });
